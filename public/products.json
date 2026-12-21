@@ -1,0 +1,10 @@
+[
+  { "id": 1, "title": "Городская куртка", "category": "Одежда", "price": 8990, "isAvailable": true, "description": "Надёжная куртка для прохладной погоды." },
+  { "id": 2, "title": "Серый спортивный комплект", "category": "Одежда", "price": 7490, "isAvailable": true, "description": "Удобный комплект для прогулок и отдыха." },
+  { "id": 3, "title": "Чёрный утеплённый комплект", "category": "Одежда", "price": 9290, "isAvailable": true, "description": "Тёплый комплект с жилетом." },
+  { "id": 4, "title": "Повседневный бомбер", "category": "Одежда", "price": 6790, "isAvailable": true, "description": "Лаконичный бомбер на каждый день." },
+  { "id": 5, "title": "Бордовая куртка", "category": "Одежда", "price": 8490, "isAvailable": true, "description": "Лёгкая куртка с капюшоном." },
+  { "id": 6, "title": "Тёмно-синее худи", "category": "Одежда", "price": 4990, "isAvailable": true, "description": "Мягкое худи на молнии." },
+  { "id": 7, "title": "Синяя ветровка", "category": "Одежда", "price": 7290, "isAvailable": true, "description": "Ветровка с четырьмя карманами." },
+  { "id": 8, "title": "Утеплённая синяя куртка", "category": "Одежда", "price": 8190, "isAvailable": true, "description": "Практичная демисезонная куртка." }
+]
