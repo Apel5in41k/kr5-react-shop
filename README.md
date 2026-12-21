@@ -19,3 +19,9 @@ npm run dev
 npm run lint
 npm run build
 ```
+
+## Ссылки
+
+- Репозиторий: https://github.com/Apel5in41k/kr5-react-shop
+- GitHub Pages: https://apel5in41k.github.io/kr5-react-shop/
+
